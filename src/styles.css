@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/pressstart2p/v15/e3t4euO8T-267oIAQAu6jDQyK3nVivY.woff2') format('woff2');
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  @apply bg-surface-900 text-white;
+}
+
+.bg-grid {
+  background-color: #0a0b0f;
+  background-image: linear-gradient(rgba(0,229,255,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(168,85,247,0.08) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px;
+}
+
+.neon-text { text-shadow: 0 0 8px rgba(0,229,255,0.8), 0 0 16px rgba(168,85,247,0.6); }
+.neon-border { box-shadow: 0 0 8px rgba(0,229,255,0.6), inset 0 0 8px rgba(168,85,247,0.35); }
+
+.button {
+  @apply px-4 py-2 rounded-md bg-surface-700 hover:bg-surface-800 border border-neon-blue/30 text-white transition-colors;
+  box-shadow: 0 0 8px rgba(0,229,255,0.35);
+}
+
+.card {
+  @apply rounded-lg border border-neon-purple/30 bg-surface-800/60 backdrop-blur p-4 shadow-neon;
+}
+
+.input {
+  @apply w-full px-3 py-2 rounded-md bg-surface-700 border border-neon-blue/30 focus:outline-none focus:ring-2 focus:ring-neon-blue/60;
+}
